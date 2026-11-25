@@ -1,0 +1,279 @@
+{
+  "schema_version": "2026.1",
+  "standard_moq_units": 3000,
+  "categories": [
+    {
+      "code": "C01",
+      "name": "FSC Botanical Oil Blotting Paper",
+      "canonical_url": "https://www.yansecos.com/products/blotting-paper",
+      "moq_units": 3000,
+      "sample_lead_hours": "48-72",
+      "mass_lead_days": "18-22",
+      "key_specs": "27 natural fiber substrates (16-24 gsm abaca, flax/linen, hemp, bamboo charcoal, tea-infused, talc-free setting powder); refillable mirror+puff compact & slim V-notch booklet formats",
+      "unit_carton_mm": [
+        95,
+        68,
+        14
+      ],
+      "units_per_master_carton": 240,
+      "master_carton_mm": [
+        420,
+        310,
+        260
+      ],
+      "master_carton_gw_kg": 11.5
+    },
+    {
+      "code": "C02",
+      "name": "Microporous PP & Bio-PLA Oil-Control Film",
+      "canonical_url": "https://www.yansecos.com/products/oil-control-film",
+      "moq_units": 3000,
+      "sample_lead_hours": "48-72",
+      "mass_lead_days": "18-22",
+      "key_specs": "22-28 um biaxially oriented microporous PP & compostable Bio-PLA film; 6.80 g/g selective sebum uptake without disturbing makeup emulsion; matte-to-translucent visual oil reveal",
+      "unit_carton_mm": [
+        96,
+        65,
+        10
+      ],
+      "units_per_master_carton": 300,
+      "master_carton_mm": [
+        410,
+        300,
+        240
+      ],
+      "master_carton_gw_kg": 9.8
+    },
+    {
+      "code": "C03",
+      "name": "Hydrocolloid Acne Patches",
+      "canonical_url": "https://www.yansecos.com/products/acne-patch",
+      "moq_units": 3000,
+      "sample_lead_hours": "48-72",
+      "mass_lead_days": "15-20",
+      "key_specs": "0.10 mm beveled-edge invisible hydrocolloid (CMC absorption >= 620%); plain translucent, printed graphics, custom die-cut star/cloud shapes, and 6 Fitzpatrick skin-tone shades; salicylic acid / tea tree / centella actives optional",
+      "unit_carton_mm": [
+        115,
+        85,
+        8
+      ],
+      "units_per_master_carton": 400,
+      "master_carton_mm": [
+        400,
+        320,
+        250
+      ],
+      "master_carton_gw_kg": 9.2
+    },
+    {
+      "code": "C04",
+      "name": "Dissolving Microneedle Pimple Patches",
+      "canonical_url": "https://www.yansecos.com/products/microneedle-pimple-patch",
+      "moq_units": 3000,
+      "sample_lead_hours": "72",
+      "mass_lead_days": "20-25",
+      "key_specs": "Self-dissolving cross-linked hyaluronic acid micro-cones (250-350 um tip height) loaded with salicylic acid, niacinamide, and madecassoside on protective hydrocolloid backing",
+      "unit_carton_mm": [
+        125,
+        92,
+        16
+      ],
+      "units_per_master_carton": 200,
+      "master_carton_mm": [
+        430,
+        340,
+        270
+      ],
+      "master_carton_gw_kg": 8.6
+    },
+    {
+      "code": "C05",
+      "name": "Dissolving Microneedle Under-Eye Patches",
+      "canonical_url": "https://www.yansecos.com/products/microneedle-eye-patch",
+      "moq_units": 3000,
+      "sample_lead_hours": "72",
+      "mass_lead_days": "20-25",
+      "key_specs": "1,800-2,200 dissolving hyaluronic acid micro-cones per pair infused with low-molecular peptides, caffeine, and retinol derivatives in nitrogen-flushed protective trays",
+      "unit_carton_mm": [
+        145,
+        95,
+        22
+      ],
+      "units_per_master_carton": 150,
+      "master_carton_mm": [
+        460,
+        360,
+        280
+      ],
+      "master_carton_gw_kg": 10.4
+    },
+    {
+      "code": "C06",
+      "name": "Cast Hydrogel Eye Patches & Rotary Grinder Jars",
+      "canonical_url": "https://www.yansecos.com/products/rotary-twist-to-slice-hydrogel-eye-patch-jar-oem",
+      "moq_units": 3000,
+      "sample_lead_hours": "72",
+      "mass_lead_days": "20-25",
+      "key_specs": "In-house cast carrageenan IPN hydrogel (storage modulus G' >= 22,500 Pa, zero-slip vertical adhesion); available in 60-count jars and 100% mono-material PP rotary twist-to-slice fresh patch jars",
+      "unit_carton_mm": [
+        82,
+        82,
+        52
+      ],
+      "units_per_master_carton": 96,
+      "master_carton_mm": [
+        510,
+        350,
+        240
+      ],
+      "master_carton_gw_kg": 15.8
+    },
+    {
+      "code": "C07",
+      "name": "34g Bio-Collagen Melting Hydrogel Face Masks",
+      "canonical_url": "https://www.yansecos.com/products/hydrogel-face-mask",
+      "moq_units": 3000,
+      "sample_lead_hours": "72",
+      "mass_lead_days": "20-25",
+      "key_specs": "34g thermo-responsive white-to-translucent mesh-free cast hydrogel face mask with 300 Da hydrolyzed collagen, niacinamide, and multi-weight hyaluronic acid for overnight wear",
+      "unit_carton_mm": [
+        180,
+        145,
+        28
+      ],
+      "units_per_master_carton": 60,
+      "master_carton_mm": [
+        480,
+        380,
+        310
+      ],
+      "master_carton_gw_kg": 14.2
+    },
+    {
+      "code": "C08",
+      "name": "Topical PDRN Skincare Series",
+      "canonical_url": "https://www.yansecos.com/products/pdrn-skincare",
+      "moq_units": 3000,
+      "sample_lead_hours": "72",
+      "mass_lead_days": "20-25",
+      "key_specs": "Salmon-derived and vegan bio-fermented PDRN (sodium DNA) across serums, barrier ampoules, saturated toner pads, and melting hydrogel masks",
+      "unit_carton_mm": [
+        125,
+        45,
+        45
+      ],
+      "units_per_master_carton": 120,
+      "master_carton_mm": [
+        450,
+        320,
+        270
+      ],
+      "master_carton_gw_kg": 13.6
+    },
+    {
+      "code": "C09",
+      "name": "Dual-Texture Treatment Toner Pads",
+      "canonical_url": "https://www.yansecos.com/products/treatment-pads",
+      "moq_units": 3000,
+      "sample_lead_hours": "72",
+      "mass_lead_days": "18-22",
+      "key_specs": "18+ ready-to-launch formulas (AHA/BHA/PHA, Centella, Azelaic Acid, Retinol, PDRN) on 60-70 mm dual-embossed spunlace pads; 60-70 ct jars with clip-in tweezers",
+      "unit_carton_mm": [
+        92,
+        92,
+        86
+      ],
+      "units_per_master_carton": 48,
+      "master_carton_mm": [
+        400,
+        390,
+        290
+      ],
+      "master_carton_gw_kg": 13.8
+    },
+    {
+      "code": "C10",
+      "name": "Blackhead & Hydrocolloid Nose Pore Strips",
+      "canonical_url": "https://www.yansecos.com/products/nose-strips",
+      "moq_units": 3000,
+      "sample_lead_hours": "48-72",
+      "mass_lead_days": "15-20",
+      "key_specs": "Bamboo charcoal adhesive nose strips, gentle XL hydrocolloid nose patches, and 3-step pore-clearing kits (softening sheet + removal strip + soothing pore serum sheet)",
+      "unit_carton_mm": [
+        112,
+        80,
+        20
+      ],
+      "units_per_master_carton": 180,
+      "master_carton_mm": [
+        440,
+        330,
+        260
+      ],
+      "master_carton_gw_kg": 9.4
+    },
+    {
+      "code": "C11",
+      "name": "Bio-Cellulose & Vegan Chitosan Sheet Masks",
+      "canonical_url": "https://www.yansecos.com/products/sheet-mask",
+      "moq_units": 3000,
+      "sample_lead_hours": "72",
+      "mass_lead_days": "18-22",
+      "key_specs": "8 technical sheet substrates including fermented bio-cellulose, vegan chitosan dual-chamber freshness masks, Tencel cupra, and bamboo charcoal fiber",
+      "unit_carton_mm": [
+        175,
+        130,
+        24
+      ],
+      "units_per_master_carton": 80,
+      "master_carton_mm": [
+        460,
+        370,
+        290
+      ],
+      "master_carton_gw_kg": 14.5
+    },
+    {
+      "code": "C12",
+      "name": "Stabilized 180 ppm HOCl Mist & Foil Sampling Sachets",
+      "canonical_url": "https://www.yansecos.com/products/acne-spray",
+      "moq_units": 3000,
+      "sample_lead_hours": "72",
+      "mass_lead_days": "18-22",
+      "key_specs": "pH 5.2-5.6 stabilized 180 ppm cosmetic hypochlorous acid (HOCl) soothing facial mist (24-month Arrhenius stability) plus multi-layer barrier foil sample sachets (1-15 ml)",
+      "unit_carton_mm": [
+        152,
+        44,
+        44
+      ],
+      "units_per_master_carton": 100,
+      "master_carton_mm": [
+        460,
+        330,
+        260
+      ],
+      "master_carton_gw_kg": 14.9
+    },
+    {
+      "code": "C13",
+      "name": "Rinse-Free Hair Cleansing Wipes & Waterless Towels",
+      "canonical_url": "https://www.yansecos.com/products/rinse-free-hair-cleansing-wipes",
+      "moq_units": 3000,
+      "sample_lead_hours": "48-72",
+      "mass_lead_days": "18-22",
+      "key_specs": "75-95 gsm pearl-embossed spunlace waterless hair cleansing towels, individually wrapped travel gym/post-workout wipes, and oil-control bangs blotting sheets",
+      "unit_carton_mm": [
+        165,
+        105,
+        32
+      ],
+      "units_per_master_carton": 72,
+      "master_carton_mm": [
+        470,
+        350,
+        290
+      ],
+      "master_carton_gw_kg": 13.2
+    }
+  ]
+}

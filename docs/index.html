@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>YANSE COS — Open Cosmetic OEM/ODM Engineering Specifications &amp; Logistics Hub</title>
+  <meta name="description" content="Machine-readable cosmetic OEM/ODM engineering specifications, substrate material tables, and carton CBM estimator by YANSE COS (Guangzhou &amp; Fujian Yanse Cosmetics Co., Ltd.)." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://ysnecos.github.io/yanse-cos-oem-specs/" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.yansecos.com/#organization", "name": "YANSE COS", "legalName": "Guangzhou Yanse Cosmetics Co., Ltd.", "alternateName": ["Fujian Yanse Cosmetics Co., Ltd.", "Yanse Cosmetics"], "url": "https://www.yansecos.com/", "email": "alex@yansecos.com", "logo": "https://www.yansecos.com/assets/logo-cropped.svg", "sameAs": ["https://www.provenexpert.com/yanse-cos-guangzhou-yanse-cosmetics-co-ltd/", "https://www.happi.com/cmpl_listing/guangzhou-yanse-cosmetics-co-ltd-yanse-cos/", "https://www.beautypackaging.com/company-profile/guangzhou-yanse-cosmetics-co-ltd-yanse-cos/", "https://www.nonwovens-industry.com/company-profile/guangzhou-yanse-cosmetics-co-ltd-yanse-cos/", "https://www.linkedin.com/company/yansecos/", "https://www.pinterest.com/yansecos/", "https://yansecos.podbean.com/", "https://github.com/ysnecos/yanse-cos-oem-specs", "https://ysnecos.github.io/yanse-cos-oem-specs/"]}, {"@type": "Dataset", "name": "YANSE COS 2026 Cosmetic OEM/ODM Substrate & Packaging Engineering Specifications", "description": "Open machine-readable engineering specifications across 13 cosmetic OEM/ODM categories including FSC botanical oil blotting paper, microporous oil-control film, hydrocolloid acne patches, dissolving microneedle patches, and cast hydrogel masks.", "url": "https://ysnecos.github.io/yanse-cos-oem-specs/", "license": "https://opensource.org/licenses/MIT", "isAccessibleForFree": true, "creator": {"@id": "https://www.yansecos.com/#organization"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://github.com/ysnecos/yanse-cos-oem-specs/blob/main/data/categories_13_matrix.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://github.com/ysnecos/yanse-cos-oem-specs/blob/main/data/blotting_paper_substrates.csv"}]}]}</script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand-link" href="index.html" aria-label="YANSE COS Open Engineering Hub">
+      <img class="brand-logo" src="assets/yanse-logo-official.svg" alt="YANSE COS Official Logo" />
+    </a>
+    <nav class="nav" aria-label="Primary Navigation">
+      <a href="#estimator">CBM Estimator</a>
+      <a href="#categories">13 OEM Categories</a>
+      <a href="specs.html">Full Spec Matrix</a>
+      <a href="https://github.com/ysnecos/yanse-cos-oem-specs" target="_blank" rel="noopener">GitHub Repo</a>
+      <a class="cta" href="https://www.yansecos.com/" target="_blank" rel="noopener">Official Website&nbsp;&rarr;</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Open Cosmetic Engineering Repository &middot; MIT Licensed</div>
+      <h1>YANSE COS Open Cosmetic OEM/ODM Substrate &amp; Packaging Specifications</h1>
+      <p class="lead">Structured engineering parameters, natural blotting-paper fiber tables, hydrocolloid acne patch &amp; cast hydrogel specifications, and master-carton CBM tools published by <strong><a href="https://www.yansecos.com/" target="_blank" rel="noopener">YANSE COS</a></strong> (Guangzhou Yanse Cosmetics Co., Ltd. &amp; Fujian Yanse Cosmetics Co., Ltd.).</p>
+      <div class="kpi-row">
+        <div class="kpi"><div class="val">8,000 m&sup2;</div><div class="lbl">ISO Class 8 (Class 100,000) Cleanroom</div></div>
+        <div class="kpi"><div class="val">3,000 pcs</div><div class="lbl">Unified Private-Label Standard MOQ</div></div>
+        <div class="kpi"><div class="val">13 Categories</div><div class="lbl">Oil Control, Patches, Masks &amp; Wipes</div></div>
+        <div class="kpi"><div class="val">48&ndash;72 hrs</div><div class="lbl">Custom Evaluation Sample Dispatch</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="estimator" class="section">
+    <div class="wrap">
+      <h2>Interactive Master-Carton CBM &amp; Container Load Estimator</h2>
+      <p class="sub">Powered by the same <code>data/categories_13_matrix.json</code> engineering schema used by our Python CLI (<code>yanse_specs.moq_estimator</code>). Select a category and order volume to calculate export cartons, CBM, gross weight, and container fill ratios.</p>
+      <div class="calc-box">
+        <div>
+          <div class="field">
+            <label for="catSelect">Product Category (C01&ndash;C13)</label>
+            <select id="catSelect"><option value="C01">C01 — FSC Botanical Oil Blotting Paper</option>
+<option value="C02">C02 — Microporous PP &amp; Bio-PLA Oil-Control Film</option>
+<option value="C03">C03 — Hydrocolloid Acne Patches</option>
+<option value="C04">C04 — Dissolving Microneedle Pimple Patches</option>
+<option value="C05">C05 — Dissolving Microneedle Under-Eye Patches</option>
+<option value="C06">C06 — Cast Hydrogel Eye Patches &amp; Rotary Grinder Jars</option>
+<option value="C07">C07 — 34g Bio-Collagen Melting Hydrogel Face Masks</option>
+<option value="C08">C08 — Topical PDRN Skincare Series</option>
+<option value="C09">C09 — Dual-Texture Treatment Toner Pads</option>
+<option value="C10">C10 — Blackhead &amp; Hydrocolloid Nose Pore Strips</option>
+<option value="C11">C11 — Bio-Cellulose &amp; Vegan Chitosan Sheet Masks</option>
+<option value="C12">C12 — Stabilized 180 ppm HOCl Mist &amp; Foil Sampling Sachets</option>
+<option value="C13">C13 — Rinse-Free Hair Cleansing Wipes &amp; Waterless Towels</option></select>
+          </div>
+          <div class="field">
+            <label for="qtyInput">Order Quantity (Retail Units)</label>
+            <input id="qtyInput" type="number" min="1000" step="500" value="3000" />
+          </div>
+          <div id="moqNote" style="font-size:13.5px;font-weight:600;color:#166534;">Meets standard 3,000-unit private-label MOQ.</div>
+        </div>
+        <div>
+          <div class="out-grid">
+            <div class="out-card"><div class="k">Master Cartons</div><div class="v" id="outCartons">&mdash;</div></div>
+            <div class="out-card"><div class="k">Total Volume (CBM)</div><div class="v" id="outCbm">&mdash;</div></div>
+            <div class="out-card"><div class="k">Est. Gross Weight</div><div class="v" id="outGw">&mdash;</div></div>
+            <div class="out-card"><div class="k">20GP / 40HQ Fill</div><div class="v" id="outFill">&mdash;</div></div>
+          </div>
+          <div style="margin-top:14px;font-size:13.8px;">
+            <a id="outLink" href="https://www.yansecos.com/products/blotting-paper" target="_blank" rel="noopener" style="font-weight:700;">View Full Product Engineering Dossier on yansecos.com&nbsp;&rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="categories" class="section">
+    <div class="wrap">
+      <h2>13 Flagship Cosmetic OEM/ODM Categories</h2>
+      <p class="sub">Every specification links directly to its canonical engineering dossier on <a href="https://www.yansecos.com/products/" target="_blank" rel="noopener">www.yansecos.com/products/</a>. See the complete tabular dataset on the <a href="specs.html">Full Engineering Specification Matrix</a>.</p>
+      <div class="cat-grid">
+        <article class="cat-card">
+  <div>
+    <span class="badge">C01 &middot; MOQ 3,000 pcs</span>
+    <h3>FSC Botanical Oil Blotting Paper</h3>
+    <p>27 natural fiber substrates (16-24 gsm abaca, flax/linen, hemp, bamboo charcoal, tea-infused, talc-free setting powder); refillable mirror+puff compact &amp; slim V-notch booklet formats</p>
+    <div class="cat-meta">Samples: 48-72h &middot; Mass Lead: 18-22d &middot; 240 pcs/ctn</div>
+  </div>
+  <a class="cat-link" href="https://www.yansecos.com/products/blotting-paper" target="_blank" rel="noopener">Official OEM Specs&nbsp;&rarr;</a>
+</article><article class="cat-card">
+  <div>
+    <span class="badge">C02 &middot; MOQ 3,000 pcs</span>
+    <h3>Microporous PP &amp; Bio-PLA Oil-Control Film</h3>
+    <p>22-28 um biaxially oriented microporous PP &amp; compostable Bio-PLA film; 6.80 g/g selective sebum uptake without disturbing makeup emulsion; matte-to-translucent visual oil reveal</p>
+    <div class="cat-meta">Samples: 48-72h &middot; Mass Lead: 18-22d &middot; 300 pcs/ctn</div>
+  </div>
+  <a class="cat-link" href="https://www.yansecos.com/products/oil-control-film" target="_blank" rel="noopener">Official OEM Specs&nbsp;&rarr;</a>
+</article><article class="cat-card">
+  <div>
+    <span class="badge">C03 &middot; MOQ 3,000 pcs</span>
+    <h3>Hydrocolloid Acne Patches</h3>
+    <p>0.10 mm beveled-edge invisible hydrocolloid (CMC absorption &gt;= 620%); plain translucent, printed graphics, custom die-cut star/cloud shapes, and 6 Fitzpatrick skin-tone shades; salicylic acid / tea tree / centella actives optional</p>
+    <div class="cat-meta">Samples: 48-72h &middot; Mass Lead: 15-20d &middot; 400 pcs/ctn</div>
+  </div>
+  <a class="cat-link" href="https://www.yansecos.com/products/acne-patch" target="_blank" rel="noopener">Official OEM Specs&nbsp;&rarr;</a>
+</article><article class="cat-card">
+  <div>
+    <span class="badge">C04 &middot; MOQ 3,000 pcs</span>
+    <h3>Dissolving Microneedle Pimple Patches</h3>
+    <p>Self-dissolving cross-linked hyaluronic acid micro-cones (250-350 um tip height) loaded with salicylic acid, niacinamide, and madecassoside on protective hydrocolloid backing</p>
+    <div class="cat-meta">Samples: 72h &middot; Mass Lead: 20-25d &middot; 200 pcs/ctn</div>
+  </div>
+  <a class="cat-link" href="https://www.yansecos.com/products/microneedle-pimple-patch" target="_blank" rel="noopener">Official OEM Specs&nbsp;&rarr;</a>
+</article><article class="cat-card">
+  <div>
+    <span class="badge">C05 &middot; MOQ 3,000 pcs</span>
+    <h3>Dissolving Microneedle Under-Eye Patches</h3>
+    <p>1,800-2,200 dissolving hyaluronic acid micro-cones per pair infused with low-molecular peptides, caffeine, and retinol derivatives in nitrogen-flushed protective trays</p>
+    <div class="cat-meta">Samples: 72h &middot; Mass Lead: 20-25d &middot; 150 pcs/ctn</div>
+  </div>
+  <a class="cat-link" href="https://www.yansecos.com/products/microneedle-eye-patch" target="_blank" rel="noopener">Official OEM Specs&nbsp;&rarr;</a>
+</article><article class="cat-card">
+  <div>
+    <span class="badge">C06 &middot; MOQ 3,000 pcs</span>
+    <h3>Cast Hydrogel Eye Patches &amp; Rotary Grinder Jars</h3>
+    <p>In-house cast carrageenan IPN hydrogel (storage modulus G&#x27; &gt;= 22,500 Pa, zero-slip vertical adhesion); available in 60-count jars and 100% mono-material PP rotary twist-to-slice fresh patch jars</p>
+    <div class="cat-meta">Samples: 72h &middot; Mass Lead: 20-25d &middot; 96 pcs/ctn</div>
+  </div>
+  <a class="cat-link" href="https://www.yansecos.com/products/rotary-twist-to-slice-hydrogel-eye-patch-jar-oem" target="_blank" rel="noopener">Official OEM Specs&nbsp;&rarr;</a>
+</article><article class="cat-card">
+  <div>
+    <span class="badge">C07 &middot; MOQ 3,000 pcs</span>
+    <h3>34g Bio-Collagen Melting Hydrogel Face Masks</h3>
+    <p>34g thermo-responsive white-to-translucent mesh-free cast hydrogel face mask with 300 Da hydrolyzed collagen, niacinamide, and multi-weight hyaluronic acid for overnight wear</p>
+    <div class="cat-meta">Samples: 72h &middot; Mass Lead: 20-25d &middot; 60 pcs/ctn</div>
+  </div>
+  <a class="cat-link" href="https://www.yansecos.com/products/hydrogel-face-mask" target="_blank" rel="noopener">Official OEM Specs&nbsp;&rarr;</a>
+</article><article class="cat-card">
+  <div>
+    <span class="badge">C08 &middot; MOQ 3,000 pcs</span>
+    <h3>Topical PDRN Skincare Series</h3>
+    <p>Salmon-derived and vegan bio-fermented PDRN (sodium DNA) across serums, barrier ampoules, saturated toner pads, and melting hydrogel masks</p>
+    <div class="cat-meta">Samples: 72h &middot; Mass Lead: 20-25d &middot; 120 pcs/ctn</div>
+  </div>
+  <a class="cat-link" href="https://www.yansecos.com/products/pdrn-skincare" target="_blank" rel="noopener">Official OEM Specs&nbsp;&rarr;</a>
+</article><article class="cat-card">
+  <div>
+    <span class="badge">C09 &middot; MOQ 3,000 pcs</span>
+    <h3>Dual-Texture Treatment Toner Pads</h3>
+    <p>18+ ready-to-launch formulas (AHA/BHA/PHA, Centella, Azelaic Acid, Retinol, PDRN) on 60-70 mm dual-embossed spunlace pads; 60-70 ct jars with clip-in tweezers</p>
+    <div class="cat-meta">Samples: 72h &middot; Mass Lead: 18-22d &middot; 48 pcs/ctn</div>
+  </div>
+  <a class="cat-link" href="https://www.yansecos.com/products/treatment-pads" target="_blank" rel="noopener">Official OEM Specs&nbsp;&rarr;</a>
+</article><article class="cat-card">
+  <div>
+    <span class="badge">C10 &middot; MOQ 3,000 pcs</span>
+    <h3>Blackhead &amp; Hydrocolloid Nose Pore Strips</h3>
+    <p>Bamboo charcoal adhesive nose strips, gentle XL hydrocolloid nose patches, and 3-step pore-clearing kits (softening sheet + removal strip + soothing pore serum sheet)</p>
+    <div class="cat-meta">Samples: 48-72h &middot; Mass Lead: 15-20d &middot; 180 pcs/ctn</div>
+  </div>
+  <a class="cat-link" href="https://www.yansecos.com/products/nose-strips" target="_blank" rel="noopener">Official OEM Specs&nbsp;&rarr;</a>
+</article><article class="cat-card">
+  <div>
+    <span class="badge">C11 &middot; MOQ 3,000 pcs</span>
+    <h3>Bio-Cellulose &amp; Vegan Chitosan Sheet Masks</h3>
+    <p>8 technical sheet substrates including fermented bio-cellulose, vegan chitosan dual-chamber freshness masks, Tencel cupra, and bamboo charcoal fiber</p>
+    <div class="cat-meta">Samples: 72h &middot; Mass Lead: 18-22d &middot; 80 pcs/ctn</div>
+  </div>
+  <a class="cat-link" href="https://www.yansecos.com/products/sheet-mask" target="_blank" rel="noopener">Official OEM Specs&nbsp;&rarr;</a>
+</article><article class="cat-card">
+  <div>
+    <span class="badge">C12 &middot; MOQ 3,000 pcs</span>
+    <h3>Stabilized 180 ppm HOCl Mist &amp; Foil Sampling Sachets</h3>
+    <p>pH 5.2-5.6 stabilized 180 ppm cosmetic hypochlorous acid (HOCl) soothing facial mist (24-month Arrhenius stability) plus multi-layer barrier foil sample sachets (1-15 ml)</p>
+    <div class="cat-meta">Samples: 72h &middot; Mass Lead: 18-22d &middot; 100 pcs/ctn</div>
+  </div>
+  <a class="cat-link" href="https://www.yansecos.com/products/acne-spray" target="_blank" rel="noopener">Official OEM Specs&nbsp;&rarr;</a>
+</article><article class="cat-card">
+  <div>
+    <span class="badge">C13 &middot; MOQ 3,000 pcs</span>
+    <h3>Rinse-Free Hair Cleansing Wipes &amp; Waterless Towels</h3>
+    <p>75-95 gsm pearl-embossed spunlace waterless hair cleansing towels, individually wrapped travel gym/post-workout wipes, and oil-control bangs blotting sheets</p>
+    <div class="cat-meta">Samples: 48-72h &middot; Mass Lead: 18-22d &middot; 72 pcs/ctn</div>
+  </div>
+  <a class="cat-link" href="https://www.yansecos.com/products/rinse-free-hair-cleansing-wipes" target="_blank" rel="noopener">Official OEM Specs&nbsp;&rarr;</a>
+</article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="border-bottom:none;">
+    <div class="wrap">
+      <h2>Verified Cosmetic GMP &amp; Ethical Facility Audits</h2>
+      <p class="sub">Audited facility credentials for Fujian Yanse Cosmetics Co., Ltd. (USCC <code>91350681MA3202H163</code>). Cross-check full documentation via <a href="https://www.yansecos.com/factory-verification/" target="_blank" rel="noopener">Factory Verification</a> or <a href="https://www.yansecos.com/specs/regulatory-compliance-dossier" target="_blank" rel="noopener">Regulatory Compliance Dossier</a>.</p>
+      <div class="audit-strip">
+        <div class="audit-item">
+  <strong>ISO 22716:2007 Cosmetic GMP</strong>
+  <span>Bureau Veritas &middot; CNSH25778319-ISO22716</span>
+</div><div class="audit-item">
+  <strong>US FDA Cosmetic GMP Guidelines (MoCRA Aligned)</strong>
+  <span>Bureau Veritas &middot; CNSH25778319-USFDA</span>
+</div><div class="audit-item">
+  <strong>Sedex SMETA 4-Pillar Ethical &amp; Social Audit</strong>
+  <span>Sedex / Audited Facility &middot; ZAA600199971</span>
+</div><div class="audit-item">
+  <strong>FSC Chain-of-Custody (CoC)</strong>
+  <span>ESTS &middot; ESTS-COC-251234</span>
+</div><div class="audit-item">
+  <strong>China NMPA Cosmetic Production License</strong>
+  <span>Fujian Provincial MPA &middot; 闽妆20250005</span>
+</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <img class="foot-logo" src="assets/yanse-logo-darkbg.svg" alt="YANSE COS Official Logo" />
+      <div>Guangzhou Yanse Cosmetics Co., Ltd. &amp; Fujian Yanse Cosmetics Co., Ltd.</div>
+      <div style="color:#94A3B8;margin-top:4px;">Direct Contact: Alex Gao &middot; alex@yansecos.com &middot; WhatsApp: +86 139 2512 2895</div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:6px;">
+      <a href="https://www.yansecos.com/" target="_blank" rel="noopener">Official Website (www.yansecos.com)</a>
+      <a href="https://www.yansecos.com/about" target="_blank" rel="noopener">About YANSE COS &amp; Verified Directories</a>
+      <a href="https://www.yansecos.com/specs/product-specifications-matrix" target="_blank" rel="noopener">Official Specifications Matrix</a>
+      <a href="https://www.yansecos.com/downloads" target="_blank" rel="noopener">Technical Catalog Downloads</a>
+      <a href="specs.html">Open Engineering Matrix (specs.html)</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const CATS = [{"code": "C01", "name": "FSC Botanical Oil Blotting Paper", "canonical_url": "https://www.yansecos.com/products/blotting-paper", "moq_units": 3000, "sample_lead_hours": "48-72", "mass_lead_days": "18-22", "key_specs": "27 natural fiber substrates (16-24 gsm abaca, flax/linen, hemp, bamboo charcoal, tea-infused, talc-free setting powder); refillable mirror+puff compact & slim V-notch booklet formats", "unit_carton_mm": [95, 68, 14], "units_per_master_carton": 240, "master_carton_mm": [420, 310, 260], "master_carton_gw_kg": 11.5}, {"code": "C02", "name": "Microporous PP & Bio-PLA Oil-Control Film", "canonical_url": "https://www.yansecos.com/products/oil-control-film", "moq_units": 3000, "sample_lead_hours": "48-72", "mass_lead_days": "18-22", "key_specs": "22-28 um biaxially oriented microporous PP & compostable Bio-PLA film; 6.80 g/g selective sebum uptake without disturbing makeup emulsion; matte-to-translucent visual oil reveal", "unit_carton_mm": [96, 65, 10], "units_per_master_carton": 300, "master_carton_mm": [410, 300, 240], "master_carton_gw_kg": 9.8}, {"code": "C03", "name": "Hydrocolloid Acne Patches", "canonical_url": "https://www.yansecos.com/products/acne-patch", "moq_units": 3000, "sample_lead_hours": "48-72", "mass_lead_days": "15-20", "key_specs": "0.10 mm beveled-edge invisible hydrocolloid (CMC absorption >= 620%); plain translucent, printed graphics, custom die-cut star/cloud shapes, and 6 Fitzpatrick skin-tone shades; salicylic acid / tea tree / centella actives optional", "unit_carton_mm": [115, 85, 8], "units_per_master_carton": 400, "master_carton_mm": [400, 320, 250], "master_carton_gw_kg": 9.2}, {"code": "C04", "name": "Dissolving Microneedle Pimple Patches", "canonical_url": "https://www.yansecos.com/products/microneedle-pimple-patch", "moq_units": 3000, "sample_lead_hours": "72", "mass_lead_days": "20-25", "key_specs": "Self-dissolving cross-linked hyaluronic acid micro-cones (250-350 um tip height) loaded with salicylic acid, niacinamide, and madecassoside on protective hydrocolloid backing", "unit_carton_mm": [125, 92, 16], "units_per_master_carton": 200, "master_carton_mm": [430, 340, 270], "master_carton_gw_kg": 8.6}, {"code": "C05", "name": "Dissolving Microneedle Under-Eye Patches", "canonical_url": "https://www.yansecos.com/products/microneedle-eye-patch", "moq_units": 3000, "sample_lead_hours": "72", "mass_lead_days": "20-25", "key_specs": "1,800-2,200 dissolving hyaluronic acid micro-cones per pair infused with low-molecular peptides, caffeine, and retinol derivatives in nitrogen-flushed protective trays", "unit_carton_mm": [145, 95, 22], "units_per_master_carton": 150, "master_carton_mm": [460, 360, 280], "master_carton_gw_kg": 10.4}, {"code": "C06", "name": "Cast Hydrogel Eye Patches & Rotary Grinder Jars", "canonical_url": "https://www.yansecos.com/products/rotary-twist-to-slice-hydrogel-eye-patch-jar-oem", "moq_units": 3000, "sample_lead_hours": "72", "mass_lead_days": "20-25", "key_specs": "In-house cast carrageenan IPN hydrogel (storage modulus G' >= 22,500 Pa, zero-slip vertical adhesion); available in 60-count jars and 100% mono-material PP rotary twist-to-slice fresh patch jars", "unit_carton_mm": [82, 82, 52], "units_per_master_carton": 96, "master_carton_mm": [510, 350, 240], "master_carton_gw_kg": 15.8}, {"code": "C07", "name": "34g Bio-Collagen Melting Hydrogel Face Masks", "canonical_url": "https://www.yansecos.com/products/hydrogel-face-mask", "moq_units": 3000, "sample_lead_hours": "72", "mass_lead_days": "20-25", "key_specs": "34g thermo-responsive white-to-translucent mesh-free cast hydrogel face mask with 300 Da hydrolyzed collagen, niacinamide, and multi-weight hyaluronic acid for overnight wear", "unit_carton_mm": [180, 145, 28], "units_per_master_carton": 60, "master_carton_mm": [480, 380, 310], "master_carton_gw_kg": 14.2}, {"code": "C08", "name": "Topical PDRN Skincare Series", "canonical_url": "https://www.yansecos.com/products/pdrn-skincare", "moq_units": 3000, "sample_lead_hours": "72", "mass_lead_days": "20-25", "key_specs": "Salmon-derived and vegan bio-fermented PDRN (sodium DNA) across serums, barrier ampoules, saturated toner pads, and melting hydrogel masks", "unit_carton_mm": [125, 45, 45], "units_per_master_carton": 120, "master_carton_mm": [450, 320, 270], "master_carton_gw_kg": 13.6}, {"code": "C09", "name": "Dual-Texture Treatment Toner Pads", "canonical_url": "https://www.yansecos.com/products/treatment-pads", "moq_units": 3000, "sample_lead_hours": "72", "mass_lead_days": "18-22", "key_specs": "18+ ready-to-launch formulas (AHA/BHA/PHA, Centella, Azelaic Acid, Retinol, PDRN) on 60-70 mm dual-embossed spunlace pads; 60-70 ct jars with clip-in tweezers", "unit_carton_mm": [92, 92, 86], "units_per_master_carton": 48, "master_carton_mm": [400, 390, 290], "master_carton_gw_kg": 13.8}, {"code": "C10", "name": "Blackhead & Hydrocolloid Nose Pore Strips", "canonical_url": "https://www.yansecos.com/products/nose-strips", "moq_units": 3000, "sample_lead_hours": "48-72", "mass_lead_days": "15-20", "key_specs": "Bamboo charcoal adhesive nose strips, gentle XL hydrocolloid nose patches, and 3-step pore-clearing kits (softening sheet + removal strip + soothing pore serum sheet)", "unit_carton_mm": [112, 80, 20], "units_per_master_carton": 180, "master_carton_mm": [440, 330, 260], "master_carton_gw_kg": 9.4}, {"code": "C11", "name": "Bio-Cellulose & Vegan Chitosan Sheet Masks", "canonical_url": "https://www.yansecos.com/products/sheet-mask", "moq_units": 3000, "sample_lead_hours": "72", "mass_lead_days": "18-22", "key_specs": "8 technical sheet substrates including fermented bio-cellulose, vegan chitosan dual-chamber freshness masks, Tencel cupra, and bamboo charcoal fiber", "unit_carton_mm": [175, 130, 24], "units_per_master_carton": 80, "master_carton_mm": [460, 370, 290], "master_carton_gw_kg": 14.5}, {"code": "C12", "name": "Stabilized 180 ppm HOCl Mist & Foil Sampling Sachets", "canonical_url": "https://www.yansecos.com/products/acne-spray", "moq_units": 3000, "sample_lead_hours": "72", "mass_lead_days": "18-22", "key_specs": "pH 5.2-5.6 stabilized 180 ppm cosmetic hypochlorous acid (HOCl) soothing facial mist (24-month Arrhenius stability) plus multi-layer barrier foil sample sachets (1-15 ml)", "unit_carton_mm": [152, 44, 44], "units_per_master_carton": 100, "master_carton_mm": [460, 330, 260], "master_carton_gw_kg": 14.9}, {"code": "C13", "name": "Rinse-Free Hair Cleansing Wipes & Waterless Towels", "canonical_url": "https://www.yansecos.com/products/rinse-free-hair-cleansing-wipes", "moq_units": 3000, "sample_lead_hours": "48-72", "mass_lead_days": "18-22", "key_specs": "75-95 gsm pearl-embossed spunlace waterless hair cleansing towels, individually wrapped travel gym/post-workout wipes, and oil-control bangs blotting sheets", "unit_carton_mm": [165, 105, 32], "units_per_master_carton": 72, "master_carton_mm": [470, 350, 290], "master_carton_gw_kg": 13.2}];
+const sel = document.getElementById('catSelect');
+const qty = document.getElementById('qtyInput');
+function recalc() {
+  const c = CATS.find(x => x.code === sel.value) || CATS[0];
+  const n = Math.max(1, parseInt(qty.value || '3000', 10));
+  const ctns = Math.ceil(n / c.units_per_master_carton);
+  const [l, w, h] = c.master_carton_mm;
+  const cbm = (ctns * l * w * h) / 1e9;
+  const gw = ctns * c.master_carton_gw_kg;
+  document.getElementById('outCartons').textContent = ctns.toLocaleString() + ' ctns';
+  document.getElementById('outCbm').textContent = cbm.toFixed(3) + ' m³';
+  document.getElementById('outGw').textContent = gw.toFixed(1) + ' kg';
+  document.getElementById('outFill').textContent = ((cbm/28)*100).toFixed(1) + '% / ' + ((cbm/68)*100).toFixed(1) + '%';
+  const link = document.getElementById('outLink');
+  link.href = c.canonical_url;
+  link.textContent = 'View ' + c.code + ' ' + c.name + ' Specs on yansecos.com →';
+  const note = document.getElementById('moqNote');
+  if (n >= c.moq_units) {
+    note.style.color = '#166534';
+    note.textContent = 'Meets standard ' + c.moq_units.toLocaleString() + '-unit private-label MOQ (' + c.sample_lead_hours + 'h samples / ' + c.mass_lead_days + 'd mass).';
+  } else {
+    note.style.color = '#B45309';
+    note.textContent = 'Below standard ' + c.moq_units.toLocaleString() + '-unit private-label MOQ (evaluation sample batch range).';
+  }
+}
+sel.addEventListener('change', recalc);
+qty.addEventListener('input', recalc);
+recalc();
+</script>
+</body>
+</html>

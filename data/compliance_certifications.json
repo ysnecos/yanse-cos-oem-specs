@@ -1,0 +1,55 @@
+{
+  "organization": {
+    "brand": "YANSE COS",
+    "commercial_entity": "Guangzhou Yanse Cosmetics Co., Ltd.",
+    "manufacturing_entity": "Fujian Yanse Cosmetics Co., Ltd.",
+    "uscc": "91350681MA3202H163",
+    "cleanroom_area_sqm": 8000,
+    "cleanroom_class": "ISO Class 8 (Class 100,000)",
+    "founded_brand_year": 2013,
+    "founded_factory_year": 2018,
+    "industry_heritage_since": 2006,
+    "official_website": "https://www.yansecos.com/",
+    "factory_verification_url": "https://www.yansecos.com/factory-verification/",
+    "compliance_dossier_url": "https://www.yansecos.com/specs/regulatory-compliance-dossier",
+    "contact": {
+      "name": "Alex Gao",
+      "title": "Founder & General Manager",
+      "email": "alex@yansecos.com",
+      "whatsapp": "+86 139 2512 2895",
+      "whatsapp_url": "https://wa.me/8613925122895"
+    }
+  },
+  "cosmetic_and_social_audits": [
+    {
+      "standard": "ISO 22716:2007 Cosmetic GMP",
+      "issuer": "Bureau Veritas",
+      "certificate_id": "CNSH25778319-ISO22716",
+      "scope": "Cosmetic skincare, facial oil-control substrates, functional patches, and hydrogel masks"
+    },
+    {
+      "standard": "US FDA Cosmetic GMP Guidelines (MoCRA Aligned)",
+      "issuer": "Bureau Veritas",
+      "certificate_id": "CNSH25778319-USFDA",
+      "scope": "Good Manufacturing Practice for cosmetic manufacturing, filling, and packaging"
+    },
+    {
+      "standard": "Sedex SMETA 4-Pillar Ethical & Social Audit",
+      "issuer": "Sedex / Audited Facility",
+      "certificate_id": "ZAA600199971",
+      "scope": "Labor standards, health & safety, environment, and business ethics"
+    },
+    {
+      "standard": "FSC Chain-of-Custody (CoC)",
+      "issuer": "ESTS",
+      "certificate_id": "ESTS-COC-251234",
+      "scope": "Responsibly sourced botanical fiber pulps for oil blotting paper and paperboard packaging"
+    },
+    {
+      "standard": "China NMPA Cosmetic Production License",
+      "issuer": "Fujian Provincial MPA",
+      "certificate_id": "闽妆20250005",
+      "scope": "Cosmetic manufacturing license for Fujian Yanse Cosmetics Co., Ltd."
+    }
+  ]
+}

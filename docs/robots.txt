@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ysnecos.github.io/yanse-cos-oem-specs/sitemap.xml
