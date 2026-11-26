@@ -35,6 +35,7 @@ def validate_repository_data(repo_root: Path = ROOT) -> Dict[str, object]:
     cat_file = repo_root / "data" / "categories_13_matrix.json"
     comp_file = repo_root / "data" / "compliance_certifications.json"
     csv_file = repo_root / "data" / "blotting_paper_substrates.csv"
+    hcp_csv_file = repo_root / "data" / "hydrocolloid_hcp003_benchmark.csv"
 
     cat_data = json.loads(cat_file.read_text(encoding="utf-8"))
     cats = cat_data.get("categories", [])
@@ -63,6 +64,15 @@ def validate_repository_data(repo_root: Path = ROOT) -> Dict[str, object]:
         rows = list(csv.DictReader(f))
         if len(rows) < 6:
             errors.append(f"Expected >= 6 substrate rows in CSV, found {len(rows)}")
+
+    with hcp_csv_file.open(encoding="utf-8") as f:
+        hcp_rows = list(csv.DictReader(f))
+        if len(hcp_rows) < 7:
+            errors.append(f"Expected >= 7 hydrocolloid benchmark rows in HCP-003 CSV, found {len(hcp_rows)}")
+        for hr in hcp_rows:
+            u = hr.get("canonical_spec_url", "")
+            if not u.startswith("https://www.yansecos.com/") or u.endswith(".html"):
+                errors.append(f"Invalid canonical_spec_url in HCP-003 CSV: {u}")
 
     # Scan every published text file across data/, docs/, src/, README.md
     scan_paths = [

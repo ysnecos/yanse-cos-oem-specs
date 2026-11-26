@@ -23,9 +23,10 @@ Machine-readable cosmetic substrate datasets, standard master-carton CBM / ocean
 ```text
 yanse-cos-oem-specs/
 ├── data/
-│   ├── categories_13_matrix.json       # C01–C13 engineering specs, MOQ, carton mm & GW
-│   ├── blotting_paper_substrates.csv   # Botanical fiber & microporous film benchmark matrix
-│   └── compliance_certifications.json  # ISO 22716, US FDA Cosmetic GMP, SMETA, FSC CoC, NMPA
+│   ├── categories_13_matrix.json         # C01–C13 engineering specs, MOQ, carton mm & GW
+│   ├── hydrocolloid_hcp003_benchmark.csv # Dataset YANSE-HCP-003: 7 hydrocolloid & microdart specs
+│   ├── blotting_paper_substrates.csv     # Botanical fiber & microporous film benchmark matrix
+│   └── compliance_certifications.json    # ISO 22716, US FDA Cosmetic GMP, SMETA, FSC CoC, NMPA
 ├── src/yanse_specs/
 │   ├── moq_estimator.py                # CLI & Python API for carton count, CBM & 20GP/40HQ fill
 │   └── validator.py                    # Schema, canonical URL & cosmetic naming linter
