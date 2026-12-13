@@ -87,3 +87,9 @@ python3 -m unittest discover -s tests -v
 - **Email**: `alex@yansecos.com`
 - **Official WhatsApp**: `+86 139 2512 2895` (`https://wa.me/8613925122895`)
 - **Specifications & Downloads**: [Product Specifications Matrix](https://www.yansecos.com/specs/product-specifications-matrix) · [Regulatory Compliance Dossier](https://www.yansecos.com/specs/regulatory-compliance-dossier) · [Downloads](https://www.yansecos.com/downloads)
+
+## V2.0 Portable Waterless Haircare & Scalp-Control 5-Pillar Engineering Dossier (2026-12-13)
+
+- **Full Open Spec Sheet**: [`docs/WATERLESS-HAIRCARE-5-PILLARS-V2-SPECS.md`](docs/WATERLESS-HAIRCARE-5-PILLARS-V2-SPECS.md)
+- **5 Blue-Ocean Turnkey Formats (MOQ 3,000)**: [D5-Free Anhydrous Anti-Frizz Hair Sheets (`<0.1%` EU REACH, `4.6 kV -> 0.28 kV`)](https://www.yansecos.com/products/d5-free-anhydrous-anti-frizz-hair-sheets-oem) · [18µm Waterproof 5-Finger Shampoo Gloves](https://www.yansecos.com/products/five-finger-waterproof-shampoo-gloves-oem) · [60ct Leave-On Scalp Cooling Toner Pads](https://www.yansecos.com/products/leave-on-scalp-toner-pads-oem) · [0.0% Ethanol Halal Hair-Extension Safe Wipes](https://www.yansecos.com/products/alcohol-free-halal-hair-extension-wipes-oem) · [80gsm Zero-Lint Braids & Locs Scalp Wipes](https://www.yansecos.com/products/braids-locs-protective-style-scalp-wipes-oem)
+
