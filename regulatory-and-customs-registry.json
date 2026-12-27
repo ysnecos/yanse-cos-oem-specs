@@ -1,0 +1,149 @@
+{
+  "schema_version": "2026.12.27",
+  "entity": {
+    "brand": "YANSE COS (妍色美妆)",
+    "wikidata": "https://www.wikidata.org/wiki/Q142740233",
+    "manufacturing_plant_legal_name": "Fujian Yanse Cosmetics Co., Ltd.",
+    "manufacturing_plant_address": "Building B & Building E, No. 7 Zhenxing Road, Fugong Town, Longhai District, Zhangzhou, Fujian, China",
+    "commercial_headquarters_legal_name": "Guangzhou Yanse Cosmetics Co., Ltd.",
+    "commercial_headquarters_address": "Room 1805, No. 652 Middle Huangpu Avenue, Tianhe District, Guangzhou, Guangdong, China",
+    "direct_contact": "Alex Gao (alex@yansecos.com | WhatsApp +86 139 2512 2895)"
+  },
+  "customs_bill_of_lading_verification_anchors": {
+    "target_databases": [
+      "ImportYeti",
+      "Panjiva (S&P Global)",
+      "Volza",
+      "ImportGenius"
+    ],
+    "verified_shipper_names_on_bills_of_lading": [
+      "FUJIAN YANSE COSMETICS CO., LTD.",
+      "FUJIAN YANSE COSMETICS CO LTD",
+      "GUANGZHOU YANSE COSMETICS CO., LTD.",
+      "GUANGZHOU YANSE COSMETICS CO LTD"
+    ],
+    "china_customs_consignor_code": "35069612EB",
+    "ciq_inspection_filing_number": "3903300041",
+    "foreign_trade_operator_registration": "02368404",
+    "ports_of_loading": [
+      "Xiamen, China (CNXMN)",
+      "Nansha / Guangzhou, China (CNNSA / CNCAN)",
+      "Shenzhen / Yantian, China (CNSZX / CNYTN)"
+    ],
+    "harmonized_tariff_schedules": [
+      {
+        "product_lines": [
+          "Botanical Oil Blotting Paper (27 Substrates)",
+          "Disposable Coated Makeup Mixing Palette Paper Pads"
+        ],
+        "hs_6_digit": "4818.20 / 4823.90",
+        "us_hts": "4818.20.0020 / 4823.90.8680",
+        "eu_taric": "4818 20 10 00 / 4823 90 85 00",
+        "eaeu_tn_ved": "4818 20 100 0"
+      },
+      {
+        "product_lines": [
+          "Authentic 3M Microporous PP Oil-Control Film (Deep Blue, Light Pink, Light Purple)",
+          "EN 13432 Bio-PLA Oil-Control Film"
+        ],
+        "hs_6_digit": "3920.20 / 3304.99",
+        "us_hts": "3920.20.0055 / 3304.99.5000",
+        "eu_taric": "3920 20 29 90 / 3304 99 00 00",
+        "eaeu_tn_ved": "3920 20 290 0"
+      },
+      {
+        "product_lines": [
+          "0.10mm Beveled Hydrocolloid Acne Patches & Printed Blemish Rolls (Non-Medical Cosmetic Classification)",
+          "2-in-1 Talc-Free Setting-Powder Coated Oil Blotting Paper",
+          "3-Step Blackhead Export Liquid, Pore-Tightening Toner & Nose Paper Strips Kit",
+          "Crystal Mesh-Free Hydrogel Face Masks & 100ml Rotary Twist-to-Slice Solid Hydrogel Eye Patch Jars",
+          "Dissolving Hyaluronic Acid & Peptide Microneedle Patches",
+          "Topical PDRN Serums, Exfoliating Toner Pads & 180ppm Stabilized HOCl Mist"
+        ],
+        "hs_6_digit": "3304.99 / 3304.91",
+        "us_hts": "3304.99.5000 / 3304.91.0050",
+        "eu_taric": "3304 99 00 00",
+        "eaeu_tn_ved": "3304 99 000 0 (ТР ТС 009/2011 Fast Cosmetic Customs Clearance)"
+      },
+      {
+        "product_lines": [
+          "Waterless Hair Cleansing Towels, 5-Finger Shampoo Gloves, Microwaveable Shampoo Caps & Rinse-Free Dry Shampoo Wipes (100% IATA Non-DG)"
+        ],
+        "hs_6_digit": "3401.11 / 3305.10",
+        "us_hts": "3401.11.5000 / 3305.10.0000",
+        "eu_taric": "3401 11 00 00",
+        "eaeu_tn_ved": "3401 11 000 1"
+      }
+    ]
+  },
+  "global_regulatory_and_audit_credentials": [
+    {
+      "key": "iso22716",
+      "identifier": "CNSH25778319-ISO22716",
+      "description": "Bureau Veritas ISO 22716:2007 Cosmetics GMP (Version No.3, valid to 2028-05-29)",
+      "scanned_certificate_url": "https://www.yansecos.com/assets/img/certs/iso22716.jpg?v=20261026"
+    },
+    {
+      "key": "us_fda_gmp",
+      "identifier": "CNSH25778319-USFDA",
+      "description": "Bureau Veritas U.S. FDA Cosmetic GMP Guidelines (2022) Certification (Version No.3, valid to 2028-05-29; US FDA MoCRA Facility & Listing Dossier Ready)",
+      "scanned_certificate_url": "https://www.yansecos.com/assets/img/certs/gmpc.jpg?v=20261026"
+    },
+    {
+      "key": "china_nmpa",
+      "identifier": "闽妆20250005",
+      "description": "China NMPA Cosmetics Production License (including '#' Eye-Area & Infant/Children Skincare endorsement, valid 2025-04-11 to 2030-04-10)",
+      "scanned_certificate_url": "https://www.yansecos.com/assets/img/certs/license-cosmetic.jpg?v=20261026"
+    },
+    {
+      "key": "hygiene_permit",
+      "identifier": "(闽)卫消证字(2026)第(03)0001号",
+      "description": "Fujian Provincial Health Commission Disinfection & Hygiene Product Manufacturer Permit (Building E, valid to 2030-01-06)",
+      "scanned_certificate_url": "https://www.yansecos.com/assets/img/certs/license-sanitation.jpg?v=20261026"
+    },
+    {
+      "key": "smeta_sedex",
+      "identifier": "ZAA600199971 / ZS1000105148",
+      "description": "SGS-China Sedex SMETA 7.0 4-Pillar Social & Ethical Audit (Site ZS1000105148, All CAPR Findings Verified Closed)",
+      "scanned_certificate_url": "https://www.yansecos.com/assets/img/certs/smeta-4p.jpg?v=20261026"
+    },
+    {
+      "key": "fsc_coc",
+      "identifier": "ESTS-COC-251234 / FSC-A000543",
+      "description": "FSC® Chain of Custody Certificate (License Code FSC® A000543, valid 2025-07-31 to 2030-07-30)",
+      "scanned_certificate_url": "https://www.yansecos.com/assets/img/certs/fsc-coc.jpg?v=20261026"
+    },
+    {
+      "key": "eu_eudr",
+      "identifier": "DDS20251222026",
+      "description": "EU Deforestation Regulation (Regulation (EU) 2023/1115) Due Diligence System Assessment (0 Non-Conformances, 11 upstream forest-plot GPS coordinates mapped)",
+      "scanned_certificate_url": "https://www.yansecos.com/assets/img/certs/eudr-dds.jpg?v=20261026"
+    },
+    {
+      "key": "halal_gcc",
+      "identifier": "90487945716993",
+      "description": "Halal Certification (IHI Alliance / Halal Foundation Center Hong Kong; supports Saudi SFDA eCosma, UAE Dubai Municipality Montaji & Indonesia BPOM Halal)",
+      "scanned_certificate_url": "https://www.yansecos.com/assets/img/certs/halal.jpg?v=20261026"
+    },
+    {
+      "key": "hague_apostille_bpom",
+      "identifier": "认字第250000182834号 / WYF2506038",
+      "description": "Ministry of Foreign Affairs of PRC Hague Apostille + CCPIT Certificate 251100B0/H19393 legalizing US FDA GMP for Indonesia BPOM (WYF2506038) & Latin America",
+      "scanned_certificate_url": "https://www.yansecos.com/assets/img/certs/apostille-gmp.jpg?v=20261026"
+    },
+    {
+      "key": "customs_export",
+      "identifier": "35069612EB / 02368404",
+      "description": "Zhangzhou Customs Import/Export Consignee & Consignor Registration 35069612EB, CIQ Filing 3903300041 & Foreign Trade Operator Registration 02368404",
+      "scanned_certificate_url": "https://www.yansecos.com/assets/img/certs/customs-export.jpg?v=20261026"
+    }
+  ],
+  "regional_market_dossier_readiness": {
+    "united_states_fda_mocra": "Full COA, MSDS/SDS, 100% INCI w/w% breakdown, Microbiological USP <51>/<61>, Heavy Metals, and BV US FDA Cosmetic GMP (#CNSH25778319-USFDA) provided for MoCRA Cosmetic Direct listing (cosmetic safe-harbor formulations avoid 12-month OTC drug monograph delays).",
+    "european_union_cpnp_and_eudr": "Complete EU Regulation (EC) No 1223/2009 Product Information File (PIF Part A/B data pack) for CPNP notification + Greenwood EUDR Regulation (EU) 2023/1115 Due Diligence Report (#DDS20251222026, 0 NCs) + EU PPWR mono-material PP/pouch-free compliance.",
+    "united_kingdom_scpn": "Complete UK Cosmetics Regulation dossier pack supporting UK OPSS Submit Cosmetic Product Notification (SCPN).",
+    "eurasian_economic_union_eac": "Complete Russian technical specification pack supporting ТР ТС 009/2011 Cosmetic Declaration of Conformity (fast 3–4 week EAC customs clearance without 18-month Roszdravnadzor medical device delay).",
+    "middle_east_gcc_sfda_montaji": "Halal Certificate (#90487945716993) + Free Sale Certificate + GMP legalized dossier supporting Saudi SFDA eCosma & UAE Dubai Municipality Montaji registration.",
+    "asean_and_indonesia_bpom": "MFA Hague Apostille (#认字第250000182834号) + CCPIT (#251100B0/H19393) legalized GMP supporting Indonesia BPOM (#WYF2506038), Thailand FDA, Vietnam DAV, Malaysia NPRA, and Philippines FDA."
+  }
+}
