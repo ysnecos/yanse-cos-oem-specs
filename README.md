@@ -79,7 +79,7 @@ python3 -m unittest discover -s tests -v
 - **Bureau Veritas US FDA Cosmetic GMP**: `#CNSH25778319-USFDA`
 - **Sedex SMETA 4-Pillar Social Audit**: `#ZAA600199971`
 - **FSC Chain-of-Custody (CoC)**: `#ESTS-COC-251234`
-- **China NMPA Production License**: `#闽妆20250005` (USCC: `91350681MA3202H163`)
+- **China NMPA Production License**: `#闽妆20250005` ()
 
 ## Direct Engineering & Sourcing Desk
 

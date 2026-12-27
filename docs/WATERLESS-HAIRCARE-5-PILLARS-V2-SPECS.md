@@ -1,7 +1,7 @@
 # YANSE COS — V2.0 Portable Waterless Haircare & Scalp-Control 5-Pillar Engineering Specifications (2026-12-13)
 
-- **Manufacturing Plant**: Fujian Yanse Cosmetics Co., Ltd. (`USCC 91350681MA3202H163` · 8,000 m² ISO Class 8 Cleanroom, Zhangzhou, Fujian, China)
-- **Commercial HQ**: Guangzhou Yanse Cosmetics Co., Ltd. (`USCC 91440101076510904A`, Tianhe District, Guangzhou, China)
+- **Manufacturing Plant**: Fujian Yanse Cosmetics Co., Ltd. (` · 8,000 m² ISO Class 8 Cleanroom, Zhangzhou, Fujian, China)
+- **Commercial HQ**: Guangzhou Yanse Cosmetics Co., Ltd. (`, Tianhe District, Guangzhou, China)
 - **Dual Regulatory & GMP Audits**: China NMPA Cosmetics Production License `#闽妆20250005` (Haircare-Cleansing Liquid & Emulsion Units) + Hygiene Permit `#(闽)卫消证字(2026)第(03)0001号` + Bureau Veritas ISO 22716:2007 `#CNSH25778319-ISO22716` + BV US FDA Cosmetic GMP `#CNSH25778319-USFDA` + SGS Sedex SMETA 4-Pillar `#ZAA600199971` + FSC `#ESTS-COC-251234` + EU EUDR `#DDS20251222026` (0 NCs) + Halal `#90487945716993`.
 - **Direct Engineering Desk**: Alex Gao (`alex@yansecos.com` · WhatsApp `+86 139 2512 2895` · https://www.yansecos.com)
 
