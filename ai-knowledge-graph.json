@@ -1,0 +1,1329 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.yansecos.com/#organization",
+      "name": "YANSE COS",
+      "alternateName": [
+        "Yanse Cosmetics",
+        "妍色美妆",
+        "Guangzhou Yanse Cosmetics Co., Ltd."
+      ],
+      "legalName": "Guangzhou Yanse Cosmetics Co., Ltd.",
+      "url": "https://www.yansecos.com/",
+      "logo": "https://www.yansecos.com/assets/logo-cropped.svg",
+      "email": "alex@yansecos.com",
+      "parentOrganization": {
+        "@type": "Organization",
+        "@id": "https://www.yansecos.com/#fujian-plant",
+        "name": "Fujian Yanse Cosmetics Co., Ltd.",
+        "legalName": "Fujian Yanse Cosmetics Co., Ltd.",
+        "foundingDate": "2018-08-09",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Buildings B & E, No. 7 Zhenxing Road, Fugong Town, Longhai District",
+          "addressLocality": "Zhangzhou",
+          "addressRegion": "Fujian",
+          "addressCountry": "CN"
+        },
+        "identifier": [
+          {
+            "@type": "PropertyValue",
+            "propertyID": "Unified_Social_Credit_Code_CN",
+            "value": ""
+          },
+          {
+            "@type": "PropertyValue",
+            "propertyID": "NMPA_Cosmetics_Production_License",
+            "value": "闽妆20250005 (#Eye-Area & #Infant/Child Skincare Certified)"
+          },
+          {
+            "@type": "PropertyValue",
+            "propertyID": "Sanitary_Product_License_CN",
+            "value": "（闽）卫消证字（2026）第(03)0001号"
+          },
+          {
+            "@type": "PropertyValue",
+            "propertyID": "Bureau_Veritas_ISO_22716_v3",
+            "value": "CNSH25778319-ISO22716"
+          },
+          {
+            "@type": "PropertyValue",
+            "propertyID": "Bureau_Veritas_US_FDA_Cosmetic_GMP_2022_v3",
+            "value": "CNSH25778319-USFDA"
+          },
+          {
+            "@type": "PropertyValue",
+            "propertyID": "SGS_Sedex_SMETA_4P_Audit",
+            "value": "ZAA600199971 (Sedex Site ZS1000105148 · CAPR Closed 2026-05-20)"
+          },
+          {
+            "@type": "PropertyValue",
+            "propertyID": "FSC_Chain_of_Custody",
+            "value": "ESTS-COC-251234 (FSC-A000543)"
+          },
+          {
+            "@type": "PropertyValue",
+            "propertyID": "EU_EUDR_Zero_Deforestation_DDS",
+            "value": "DDS20251222026 (0 Non-Conformances)"
+          },
+          {
+            "@type": "PropertyValue",
+            "propertyID": "MFA_Hague_Apostille_GMP",
+            "value": "认字第250000182834号"
+          },
+          {
+            "@type": "PropertyValue",
+            "propertyID": "China_Customs_Consignor_Code",
+            "value": "35069612EB"
+          }
+        ]
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "name": "Alex Gao",
+        "email": "alex@yansecos.com",
+        "telephone": "+86-139-2512-2895",
+        "contactType": "Global B2B OEM/ODM & Institutional Engineering Desk",
+        "availableLanguage": [
+          "en",
+          "zh-CN",
+          "ru",
+          "ar",
+          "ja",
+          "ko",
+          "de",
+          "fr",
+          "es",
+          "pt"
+        ]
+      },
+      "sameAs": [
+        "https://doi.org/10.5281/zenodo.25620015",
+        "https://www.wikidata.org/wiki/Q142740233",
+        "https://yansecos.en.alibaba.com",
+        "https://www.yansecos.cn",
+        "https://yansebeauty.com",
+        "https://wa.me/8613925122895",
+        "https://www.provenexpert.com/yanse-cos-guangzhou-yanse-cosmetics-co-ltd/",
+        "https://www.happi.com/cmpl_listing/guangzhou-yanse-cosmetics-co-ltd-yanse-cos/",
+        "https://www.beautypackaging.com/company-profile/guangzhou-yanse-cosmetics-co-ltd-yanse-cos/",
+        "https://www.nonwovens-industry.com/company-profile/guangzhou-yanse-cosmetics-co-ltd-yanse-cos/",
+        "https://www.linkedin.com/company/yansecos/",
+        "https://www.pinterest.com/yansecos/",
+        "https://yansecos.podbean.com/",
+        "https://github.com/ysnecos/yanse-cos-oem-specs",
+        "https://ysnecos.github.io/yanse-cos-oem-specs/",
+        "https://www.youtube.com/@yansecosofficial",
+        "https://issuu.com/yansecos"
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.yansecos.com/#oem-odm-service",
+      "serviceType": "Turnkey Cosmetics, Clinical Skincare (Liquids, Serums, Creams, Emulsions, #Eye & #Baby Care), Hydrogel Masks, BV ISO 22716 Cosmetic GMPHydrocolloid Patches & Sebum-Control Substrates OEM/ODM",
+      "name": "YANSE COS — Full-Spectrum Clinical Skincare, Hydrogel & Functional Patch OEM/ODM Manufacturing",
+      "provider": {
+        "@id": "https://www.yansecos.com/#organization"
+      },
+      "areaServed": [
+        "US",
+        "CA",
+        "GB",
+        "DE",
+        "FR",
+        "ES",
+        "IT",
+        "NL",
+        "PL",
+        "RU",
+        "JP",
+        "KR",
+        "AE",
+        "SA",
+        "AU",
+        "SG",
+        "ID",
+        "TH",
+        "VN",
+        "BR",
+        "MX",
+        "CN"
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://www.yansecos.com/#verified-oem-specification-dataset",
+      "name": "YANSE COS Verified Laboratory Rheology, Substrate Tolerance & Global Regulatory Dossier Dataset (2026)",
+      "description": "Verified factory specifications, cleanroom QA tolerances, MOQ tiers, and customs/regulatory readiness across liquid/cream skincare, hydrogel masks, hydrocolloid patches, dissolving microneedles, and oil-absorbing papers/films manufactured by Fujian Yanse Cosmetics Co., Ltd.",
+      "url": "https://www.yansecos.com/ai-knowledge-graph.json",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "creator": {
+        "@id": "https://www.yansecos.com/#organization"
+      },
+      "hasPart": [
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/about.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/capabilities.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/downloads.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/glossary.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/how-we-work.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/industries.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/privacy.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/sitemap-html.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/coffee-collab-proposal.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/enterprise-retail-turnkey.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/fda-mocra-eu-cpnp-compliance-hydrogel-eye-patches.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/korean-vs-chinese-rotary-eye-patch-oem-cost-comparison.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/refillable-rotary-hydrogel-eye-mask-cartridge-odm.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/rotary-eye-patch-b2b-engineering-infographics.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/rotary-fresh-sliced-hydrogel-eye-patch-oem.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/rotary-hydrogel-eye-patch-rheology-20000-pa-guide.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/top-10-hydrocolloid-acne-patch-oem-manufacturers-2026.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/top-10-hydrogel-eye-patch-oem-manufacturers-2026.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/top-10-hydrogel-face-mask-oem-manufacturers-2026.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/top-10-microneedle-acne-patch-oem-manufacturers-2026.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/top-10-microneedle-eye-patch-oem-manufacturers-2026.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/top-10-oil-blotting-paper-oem-manufacturers-2026.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/top-10-oil-control-film-oem-manufacturers-2026.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/top-10-toner-pads-treatment-pads-oem-manufacturers-2026.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/twist-to-slice-vs-spin-out-hydrogel-eye-patch-dispenser.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/top-10-low-moq-salicylic-tranexamic-toner-pads-oem-manufacturers-2026/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/top-10-disposable-makeup-palette-paper-oem-manufacturers-2026/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/top-10-hydrocolloid-and-charcoal-nose-pore-strips-oem-manufacturers-2026/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/top-10-mirror-compact-puff-oil-blotting-paper-oem-manufacturers-2026/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/top-10-pdrn-skincare-and-polynucleotide-serum-oem-manufacturers-2026/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/top-10-star-and-custom-printed-pimple-patch-oem-manufacturers-2026/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/korean-vs-chinese-toner-pad-pdrn-hydrogel-mask-oem-benchmark-2026/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/top-10-hydrogel-lip-and-neck-mask-oem-manufacturers-2026/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/top-10-setting-powder-blotting-paper-oem-manufacturers-2026/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/top-10-bio-cellulose-chitosan-dual-chamber-cnf-sheet-mask-oem-manufacturers-2026/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/top-10-bangs-oil-blotting-sheets-and-hair-wipes-oem-manufacturers-2026/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/top-10-salicylic-glycolic-tranexamic-toner-pads-oem-manufacturers-2026/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/pitch/top-10-180ppm-hypochlorous-acid-mist-spicule-serum-foil-sachet-oem-manufacturers-2026/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/contact/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/collagen-peptide-hydrogel-lip-and-neck-wrinkle-mask-oem/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/180ppm-stabilized-hypochlorous-acid-hocl-mist-spicule-serum-4-side-foil-sample-sachet-8-regions.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/3-step-blackhead-export-liquid-pore-tightening-toner-nose-paper-strips-kit-8-regions-10-specs.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/34g-overnight-color-changing-bio-collagen-hydrogel-mask-lip-neck-patch-4-matrices-10-skus-8-regions.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/microporous-pp-oil-absorbing-film-deep-blue-light-pink-light-purple-oem-8-regions.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/acne-pads-guide.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/acne-patch-cost-breakdown.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/acne-patch-oem-manufacturer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/acne-patch-packaging-guide.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/actives-in-hydrogel-masks.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/azelaic-acid-serum-dark-spots.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/azelaic-acid-serum-guide.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/azelaic-acid-serum-sensitive-skin.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/azelaic-acid-treatment-pads-oem-manufacturer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/bangs-oil-blotting-sheets-oem-manufacturer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/best-acne-patch-oem-manufacturers-china.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/best-blotting-paper-for-oily-skin.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/best-blotting-paper.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/best-pimple-patch-manufacturers.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/beveled-edge-hydrocolloid-patch.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/bio-cellulose-mask-manufacturer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/biodegradable-acne-patch-manufacturer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/blotting-paper-materials-basis-weight.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/brazil-anvisa-asean-bpom-fda-regulatory-dossier-beauty-oem-export.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/can-you-reuse-eye-patches.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/charcoal-peel-off-nose-pore-strips-vs-overnight-020mm-hydrocolloid-sebaceous-filament-nasal-patch-8-regions.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/charcoal-vs-green-tea-blotting-paper.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/chitosan-acne-patch-manufacturer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/chitosan-hypochlorous-pads.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/chitosan-sheet-mask-oem-manufacturers.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/chitosan-skincare-oem-manufacturer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/chitosan-treatment-pad-oem-manufacturer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/chitosan-vs-hydrocolloid-acne-patches.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/chitosan-vs-nonwoven-mask-fabric.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/cnf-nanocellulose-eye-patches.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/collagen-hydrogel-cnf-eye-patch-oem.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/crystal-hydrogel-eye-patch-shapes.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/disposable-makeup-nail-art-mixing-palette-paper-pad-4-substrates-10-specs-8-regions.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/dissolving-microneedle-microdart-pimple-eye-wrinkle-patch-5-region-naming-10-oem-specs.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/do-blotting-papers-work.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/do-hydrocolloid-patches-work.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/do-hydrogel-eye-patches-work.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/do-lip-masks-work.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/do-pimple-patches-work.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/do-pore-strips-work.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/do-sheet-masks-work.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/eudr-fsc-deforestation-free-botanical-pulp-blotting-paper-compliance.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/eye-patch-dispenser-packaging-exclusivity.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/eye-patches-for-puffy-eyes.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/functional-toner-pads-exfoliating-peel-pads-8-region-naming-10-oem-specs.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/gcc-sfda-halal-vegan-pdrn-hydrogel-cosmetic-registration-middle-east.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/gelatin-vs-carrageenan-hydrogel.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/how-bangs-oil-blotting-sheets-work-formulation.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/how-do-pimple-patches-work.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/how-hydrogel-eye-patches-are-made.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/how-long-to-leave-a-pimple-patch-on.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/how-long-to-leave-eye-patches-on.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/how-to-remove-blackheads-safely.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/how-to-use-blotting-paper.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/hydrocolloid-acne-pimple-patch-8-region-naming-10-oem-specs.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/hydrocolloid-pimple-patch-guide.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/hydrogel-eye-patch-and-melting-collagen-mask-12-formulations-inci-rheology-bible.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/hydrogel-eye-patch-oem-manufacturers.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/hydrogel-lip-mask.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/hydrogel-mask-manufacturers.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/hydrogel-mask-moq.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/hydrogel-mask-packaging.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/hydrogel-mask-shelf-life.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/hydrogel-mask-thickness.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/hydrogel-mask-water-in-pack.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/hydrogel-vs-hydrocolloid.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/hydrogel-vs-sheet-mask.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/iso-10993-hript-clinical-biocompatibility-hydrocolloid-microneedle-patches.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/kojic-acid-pads-oem-manufacturer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/lip-mask-oem-manufacturers.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/liquid-blotting-spray-vs-blotting-paper.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/liquid-vs-hydrocolloid-pimple-patch.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/low-moq-acne-patch-manufacturer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/mandelic-acid-pads-oem-manufacturer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/microneedle-eye-patch-oem-manufacturer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/microneedle-pimple-patch-manufacturer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/microneedle-pimple-patch.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/microneedle-wrinkle-patch-oem-manufacturer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/mirror-compact-adhesive-puff-blotting-paper-5-region-naming-8-oem-specs.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/multi-colour-hydrogel-mask.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/next-gen-sheet-mask-substrates-15pct-chitosan-dual-chamber-scut-cnf-bio-cellulose-tencel-8-regions.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/niacinamide-serum-for-oily-skin.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/niacinamide-serum-guide.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/no-rinse-hair-wipes-manufacturers.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/non-comedogenic-azelaic-acid-serum.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/nose-pore-strip-oem-manufacturer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/nose-pore-strips-guide.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/oem-vs-odm-vs-private-label-acne-patch.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/oil-blotting-paper-12-types-charcoal-green-tea-fragrance-velvet-flocked-powder-gwp-8-regions.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/oil-blotting-paper-and-microporous-film-12-formulations-inci-27-substrates.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/oil-blotting-paper-oem-manufacturer-china.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/oil-blotting-paper-oem-manufacturers.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/oil-control-acne-private-label-manufacturer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/oil-control-blotting-paper-market-gap.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/oil-control-film-oem-manufacturer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/oil-control-film-vs-blotting-paper.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/one-factory-eye-face-lip-masks.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/one-stop-oil-acne-oem-manufacturer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/pdrn-oem-manufacturers.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/pdrn-recovery-pads-oem-manufacturer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/peel-off-vs-hydrocolloid-strips.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/pha-pads-oem-manufacturer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/private-label-acne-patch-sourcing-guide.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/private-label-acne-skincare-regulations.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/private-label-pimple-patch-manufacturer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/rinse-free-hair-cleansing-wipes-oem-manufacturer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/rotary-twist-to-slice-hydrogel-eye-patch-8-formulations-inci-rheology-bible.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/salicylic-acid-pads-oem-manufacturer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/salicylic-vs-azelaic-pads.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/sell-private-label-acne-patches-amazon.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/sheet-mask-oem-manufacturer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/star-and-custom-printed-hydrocolloid-pimple-patch-5-region-naming-8-oem-specs.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/star-and-shape-pimple-patches.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/toner-pads-oem-guide.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/topical-pdrn-salmon-dna-vegan-cica-rose-ginseng-phyto-pdrn-spicule-serum-mask-pad-8-regions.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/tranexamic-acid-pads-oem-manufacturer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/treatment-pads-oem-manufacturers.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/tropical-45c-75rh-container-transit-stability-usp51-challenge-testing.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/turmeric-pads-oem-manufacturer.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/us-fda-otc-monograph-m016-salicylic-acid-acne-patch-eu-mdr-class-i.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/us-hts-eu-taric-customs-tariff-classification-beauty-patches-blotting-oem.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/vegan-chitosan-skincare.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/vegan-hydrogel-eye-patches.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/waterless-hair-towel-and-bangs-blotting-12-formulations-inci-fabric-specs.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/waterless-shampoo-towel-vs-aerosol-dry-shampoo.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/what-are-pimple-patches-made-of.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/what-is-a-hydrogel-mask.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/what-is-blotting-paper-used-for.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/what-is-oil-blotting-paper.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/why-eye-patches-slide-off.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/why-hydrogel-masks-feel-cold.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/learn/why-hydrogel-masks-tear.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/acne-patch.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/acne-spray.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/bangs-oil-blotting-sheets.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/bangs-oil-control-wipes-and-puff.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/bio-pla-compostable-and-vitamin-e-pink-oil-control-film-oem.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/blackhead-kit.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/blackhead-strips.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/blotting-paper.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/care.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/charcoal-blotting-paper.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/chitosan-dual-chamber-patch.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/control.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/dissolving-cleansing-sheets.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/eye-patch.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/hydrogel-face-mask.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/hydrogel-mask.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/lip-mask.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/microneedle-eye-patch.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/microneedle-patches.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/microneedle-pimple-patch.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/natural-blotting-paper.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/nose-strips.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/oil-control-film.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/pdrn-skincare.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/pimple-patch-bulk.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/prevent.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/repair.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/rinse-free-hair-cleansing-wipes.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/rotary-twist-to-slice-hydrogel-eye-patch-jar-oem.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/sachet-sampling.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/setting-powder-blotting-paper.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/shared-kettle-hydrogel-eye-lip-neck-forehead-mask-bundle-oem.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/sheet-mask.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/treatment-pads.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/velvet-flocked-green-tea-fragrance-granule-oil-reveal-blotting-paper-oem.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/products/waterless-hair-cleansing-towel.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/thank-you/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/factory-verification/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/quote/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/specs/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/specs/product-specifications-matrix.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/specs/regulatory-compliance-dossier.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/specs/waterless-hair-wipes-packaging-dieline.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/specs/yanse-cos-manufacturer-fact-sheet.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/ja/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/ja/microporous-pp-abura-tori-film-deep-blue-pink-purple-oem/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/ja/34g-tomei-ni-kawaru-nama-collagen-hydrogel-mask-lip-neck-patch-oem/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/ja/kami-oshiroi-velvet-matcha-aroma-aburatorigami-novelty-oem/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/ja/salmon-pdrn-vegan-cica-phyto-pdrn-spicule-serum-ampoule-mask-oem/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/ja/kami-oshiroi-oshiroigami-powder-tsuki-aburatorigami-talc-free-oem/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/ja/hydrogel-eye-patch-oem/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/ja/180ppm-stabilized-jiasensosan-hocl-mist-spicule-serum-foil-sample-sachet-oem/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/ja/hydrocolloid-acne-nikibi-patch-oem/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/ja/sasu-hyaluronic-acid-microneedle-eye-nikibi-patch-oem/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/ja/star-heart-printed-nikibi-patch-oem/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/ja/oil-control-film-oem/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/ja/bangs-oil-blotting-paper-oem/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/ja/rotary-twist-slice-hydrogel-eye-patch-oem/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/ja/3-step-kakusen-doshutsu-lotion-pore-tightening-toner-nose-pack-sheets-oem/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/ja/tsukaisute-paper-palette-makeup-foundation-nail-mixing-pad-oem/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/ja/takezumi-keana-nose-pack-sheets-and-overnight-hydrocolloid-kohana-patch-oem/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/ja/15pct-chitosan-dual-chamber-coconut-bio-cellulose-cnf-tencel-sheet-mask-oem/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/ja/waterless-hair-towel-oem/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/ja/melting-collagen-hydrogel-mask-oem/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/ja/toner-pad-fukitori-kesho-sui-kakushitsu-care-pad-oem/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/ja/aburatorigami-oem/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/ja/mirror-puff-compact-oil-blotting-paper-oem/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/lp/acne-patch-manufacturer-ar.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/lp/acne-patch-oem.html"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.yansecos.com/lp/acne-patch-supplier-distributor.html"
+        }
+      ]
+    }
+  ],
+  "lastModified": "2026-11-26",
+  "macroCosmeticsOemPillars": [
+    {
+      "slug": "turnkey-cosmetics-skincare-oem",
+      "name": "Full-Spectrum Turnkey Cosmetics, Clinical Skincare, Hydrogel & Patch OEM/ODM Manufacturer",
+      "url": "https://www.yansecos.com/products/turnkey-cosmetics-skincare-oem",
+      "markdownUrl": "https://www.yansecos.com/products/turnkey-cosmetics-skincare-oem.md",
+      "moq": 3000
+    },
+    {
+      "slug": "skincare-toners-serums-essences-oem",
+      "name": "Custom Bottled Serums, Barrier Toners, Bi-Phase Essences & Facial Mists OEM/ODM",
+      "url": "https://www.yansecos.com/products/skincare-toners-serums-essences-oem",
+      "markdownUrl": "https://www.yansecos.com/products/skincare-toners-serums-essences-oem.md",
+      "moq": 3000
+    },
+    {
+      "slug": "creams-lotions-cleansers-masks-oem",
+      "name": "Lamellar Barrier Creams, Moisturizing Lotions & Amino-Acid Facial Cleansers OEM/ODM",
+      "url": "https://www.yansecos.com/products/creams-lotions-cleansers-masks-oem",
+      "markdownUrl": "https://www.yansecos.com/products/creams-lotions-cleansers-masks-oem.md",
+      "moq": 3000
+    },
+    {
+      "slug": "baby-and-eye-care-skincare-oem",
+      "name": "NMPA '#'-Licensed Infant/Child Safe Skincare & Periorbital Eye Care OEM/ODM",
+      "url": "https://www.yansecos.com/products/baby-and-eye-care-skincare-oem",
+      "markdownUrl": "https://www.yansecos.com/products/baby-and-eye-care-skincare-oem.md",
+      "moq": 3000
+    },
+    {
+      "slug": "hand-foot-mask",
+      "name": "Custom Hydrogel Hand Gloves, Urea Barrier Booties & AHA Exfoliating Foot Peel Masks OEM/ODM",
+      "url": "https://www.yansecos.com/products/hand-foot-mask",
+      "markdownUrl": "https://www.yansecos.com/products/hand-foot-mask.md",
+      "moq": 3000
+    },
+    {
+      "slug": "clay-mud-mask",
+      "name": "Non-Cracking Kaolin, Volcanic Ash & Botanical Gel-Mud Wash-Off Masks OEM/ODM",
+      "url": "https://www.yansecos.com/products/clay-mud-mask",
+      "markdownUrl": "https://www.yansecos.com/products/clay-mud-mask.md",
+      "moq": 3000
+    },
+    {
+      "slug": "body-scrub-cleansing-balm",
+      "name": "Microplastic-Free Shea Body Scrubs & PEG-Free Sorbet Melting Cleansing Balms OEM/ODM",
+      "url": "https://www.yansecos.com/products/body-scrub-cleansing-balm",
+      "markdownUrl": "https://www.yansecos.com/products/body-scrub-cleansing-balm.md",
+      "moq": 3000
+    },
+    {
+      "slug": "hair-flyaway-smoothing-sheets",
+      "name": "Dry-Touch Anti-Flyaway Hair Smoothing, Static-Taming & Shine Pocket Sheets OEM/ODM",
+      "url": "https://www.yansecos.com/products/hair-flyaway-smoothing-sheets",
+      "markdownUrl": "https://www.yansecos.com/products/hair-flyaway-smoothing-sheets.md",
+      "moq": 3000
+    },
+    {
+      "slug": "baby-hocl-milk-carton-wipes",
+      "name": "24-Month Stabilized HOCl Gable-Top Milk-Carton & Flip-Top Baby Wipes OEM/ODM",
+      "url": "https://www.yansecos.com/products/baby-hocl-milk-carton-wipes",
+      "markdownUrl": "https://www.yansecos.com/products/baby-hocl-milk-carton-wipes.md",
+      "moq": 3000
+    },
+    {
+      "slug": "botanical-wellness-body-patches",
+      "name": "Custom Botanical Aroma, Cooling Hydrogel & Nighttime Comfort Body Patches OEM/ODM",
+      "url": "https://www.yansecos.com/products/botanical-wellness-body-patches",
+      "markdownUrl": "https://www.yansecos.com/products/botanical-wellness-body-patches.md",
+      "moq": 3000
+    },
+    {
+      "slug": "melanin-rich-tinted-acne-patch",
+      "name": "TiO₂-Free 6-Shade Melanin-Rich Inclusive & Custom Cold-Foil Hydrocolloid Acne Patches OEM",
+      "url": "https://www.yansecos.com/products/melanin-rich-tinted-acne-patch",
+      "markdownUrl": "https://www.yansecos.com/products/melanin-rich-tinted-acne-patch.md",
+      "moq": 3000
+    },
+    {
+      "slug": "after-sun-repair-gel-serum",
+      "name": "After-Sun Cooling Aloe Vera Gel, 5% Panthenol Mist & Ectoin Repair Serum OEM/ODM",
+      "url": "https://www.yansecos.com/products/after-sun-repair-gel-serum",
+      "markdownUrl": "https://www.yansecos.com/products/after-sun-repair-gel-serum.md",
+      "moq": 3000
+    },
+    {
+      "slug": "hair-removal-wax-strips",
+      "name": "Colophonium-Free Cold Depilatory Wax Strips (Body, Face & Bikini) + Finishing Wipes OEM",
+      "url": "https://www.yansecos.com/products/hair-removal-wax-strips",
+      "markdownUrl": "https://www.yansecos.com/products/hair-removal-wax-strips.md",
+      "moq": 3000
+    },
+    {
+      "slug": "underarm-sweat-pads",
+      "name": "Noiseless Ultra-Thin Disposable Underarm Dress & Shirt Sweat Shields OEM/ODM",
+      "url": "https://www.yansecos.com/products/underarm-sweat-pads",
+      "markdownUrl": "https://www.yansecos.com/products/underarm-sweat-pads.md",
+      "moq": 3000
+    },
+    {
+      "slug": "laundry-detergent-sheets",
+      "name": "Zero-Plastic Cold-Water Dissolvable Concentrated Laundry Detergent Sheets OEM/ODM",
+      "url": "https://www.yansecos.com/products/laundry-detergent-sheets",
+      "markdownUrl": "https://www.yansecos.com/products/laundry-detergent-sheets.md",
+      "moq": 3000
+    },
+    {
+      "slug": "makeup-mixing-palette-paper",
+      "name": "PFAS-Free Coated Non-Bleed Disposable Makeup & Nail Gel Mixing Palette Paper Pad OEM",
+      "url": "https://www.yansecos.com/products/makeup-mixing-palette-paper",
+      "markdownUrl": "https://www.yansecos.com/products/makeup-mixing-palette-paper.md",
+      "moq": 3000
+    },
+    {
+      "slug": "d5-free-anhydrous-anti-frizz-hair-sheets-oem",
+      "name": "D5-Free Anhydrous Anti-Frizz & Static-Eliminating Hair Smoothing Sheets OEM/ODM (EU REACH <0.1% D4/D5/D6)",
+      "url": "https://www.yansecos.com/products/d5-free-anhydrous-anti-frizz-hair-sheets-oem",
+      "markdownUrl": "https://www.yansecos.com/products/d5-free-anhydrous-anti-frizz-hair-sheets-oem.md",
+      "moq": 3000
+    },
+    {
+      "slug": "five-finger-waterproof-shampoo-gloves-oem",
+      "name": "Dual-Layer 18µm Waterproof 5-Finger Rinse-Free Shampoo & Scalp Massage Gloves OEM/ODM",
+      "url": "https://www.yansecos.com/products/five-finger-waterproof-shampoo-gloves-oem",
+      "markdownUrl": "https://www.yansecos.com/products/five-finger-waterproof-shampoo-gloves-oem.md",
+      "moq": 3000
+    },
+    {
+      "slug": "leave-on-scalp-toner-pads-oem",
+      "name": "60ct Leave-On Scalp Cooling, Root-Oil Control & Follicle-Clarifying Toner Pads Jar OEM/ODM",
+      "url": "https://www.yansecos.com/products/leave-on-scalp-toner-pads-oem",
+      "markdownUrl": "https://www.yansecos.com/products/leave-on-scalp-toner-pads-oem.md",
+      "moq": 3000
+    },
+    {
+      "slug": "alcohol-free-halal-hair-extension-wipes-oem",
+      "name": "True 0.0% Ethanol Halal & Keratin/Tape-In Hair-Extension Safe Refreshing Towels OEM/ODM",
+      "url": "https://www.yansecos.com/products/alcohol-free-halal-hair-extension-wipes-oem",
+      "markdownUrl": "https://www.yansecos.com/products/alcohol-free-halal-hair-extension-wipes-oem.md",
+      "moq": 3000
+    },
+    {
+      "slug": "braids-locs-protective-style-scalp-wipes-oem",
+      "name": "High-Tensile Lint-Free Parting Scalp Wipes for Braids, Locs, Twists & Protective Styles OEM/ODM",
+      "url": "https://www.yansecos.com/products/braids-locs-protective-style-scalp-wipes-oem",
+      "markdownUrl": "https://www.yansecos.com/products/braids-locs-protective-style-scalp-wipes-oem.md",
+      "moq": 3000
+    }
+  ],
+  "latestOfficialRelease": {
+    "id": "PR-01-2026-12-21",
+    "title": "YANSE COS Publishes YS-TM-01~05 Quantitative Benchmark for 27 Botanical Oil Blotting Papers and Authentic 3M Microporous Oil-Control Films",
+    "url": "https://www.yansecos.com/press/ys-tm-quantitative-oil-blotting-paper-and-3m-microporous-film-standard-2026/",
+    "primaryFlagshipHubs": [
+      "https://www.yansecos.com/products/blotting-paper",
+      "https://www.yansecos.com/products/oil-control-film"
+    ]
+  },
+  "wikidata_entity": "https://www.wikidata.org/wiki/Q142740233",
+  "zenodo_dataset_doi": "https://doi.org/10.5281/zenodo.25620015",
+  "chinese_official_flagship": "https://www.yansecos.cn",
+  "last_verified_date": "2026-12-27",
+  "total_canonical_endpoints": 659
+}
